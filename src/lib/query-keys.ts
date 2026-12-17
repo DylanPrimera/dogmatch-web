@@ -1,0 +1,18 @@
+export const queryKeys = {
+  me: ["me"] as const,
+  municipalities: (query: string) => ["municipalities", query] as const,
+  breeds: ["breeds"] as const,
+  myDogs: ["dogs", "mine"] as const,
+  dog: (dogId: string) => ["dogs", dogId] as const,
+  discovery: (dogId: string) => ["discovery", dogId] as const,
+  likeQuota: ["likes", "quota"] as const,
+  matches: ["matches"] as const,
+  messages: (matchId: string) => ["matches", matchId, "messages"] as const,
+  contact: (matchId: string) => ["matches", matchId, "contact"] as const,
+  documents: (dogId: string) => ["dogs", dogId, "documents"] as const,
+  blocks: ["blocks"] as const,
+  adminVerification: ["admin", "verification"] as const,
+  adminReports: (status: string) => ["admin", "reports", status] as const,
+  adminReport: (reportId: string) => ["admin", "report", reportId] as const,
+  adminClosed: ["admin", "closed"] as const,
+};

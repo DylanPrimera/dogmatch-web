@@ -1,0 +1,10 @@
+export { DiscoverIcon } from "./discover-icon";
+export { MatchesIcon } from "./matches-icon";
+export { ProfileIcon } from "./profile-icon";
+export { LikesIcon } from "./likes-icon";
+export { VerifiedIcon } from "./verified-icon";
+export { EmptySolidIcon } from "./empty-solid-icon";
+export { BrandIcon } from "./brand-icon";
+export { TrailIcon } from "./trail-icon";
+export { TrailLargeIcon } from "./trail-lg-icon";
+export { HeartPawIcon } from "./heart-paw-icon";

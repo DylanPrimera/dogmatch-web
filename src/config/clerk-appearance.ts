@@ -1,0 +1,28 @@
+export const clerkAppearance = {
+  variables: {
+    colorPrimary: "#86223b",
+    colorPrimaryForeground: "#fbf3ee",
+    colorBackground: "#fffaf6",
+    colorForeground: "#2b1a1f",
+    colorMutedForeground: "#5e4a50",
+    colorMuted: "#f3e1d8",
+    colorInput: "#fffaf6",
+    colorInputForeground: "#2b1a1f",
+    colorBorder: "#8c7478",
+    colorNeutral: "#2b1a1f",
+    colorDanger: "#6b1a2f",
+    colorSuccess: "#3f5a3e",
+    colorRing: "#86223b",
+    fontFamily: "var(--font-plus-jakarta-sans), Plus Jakarta Sans, ui-sans-serif, sans-serif",
+    fontSize: "1rem",
+    borderRadius: "0.75rem",
+  },
+  elements: {
+    cardBox: "shadow-none border border-line rounded-2xl",
+    card: "bg-card",
+    headerTitle: "text-headline font-bold tracking-[-0.03em]",
+    formButtonPrimary: "min-h-12 rounded-xl text-base font-semibold normal-case",
+    formFieldInput: "min-h-12 rounded-xl border-line-strong",
+    footer: "bg-card",
+  },
+};
