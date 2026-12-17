@@ -4,7 +4,7 @@ import { VerifiedIcon } from "@/components/ui/icons";
 
 export function VerificationBand() {
   return (
-    <section id="verificacion" className="bg-band text-paper">
+    <section id="verificacion" className="scroll-mt-20 md:scroll-mt-0 bg-band text-paper">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:grid-cols-12 md:px-10 md:py-28">
         <div className="md:col-span-6">
           <h2 className="text-3xl font-bold leading-tight tracking-[-0.03em] md:text-[2.75rem]">Verificado quiere decir revisado por una persona.</h2>

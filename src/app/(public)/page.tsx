@@ -8,6 +8,7 @@ import { Hero } from "./ui/hero";
 import { HowItWorks } from "./ui/how-it-works";
 import { PhotoCredits } from "./ui/photo-credits";
 import { Rules } from "./ui/rules";
+import { ScrollToTopButton } from "./ui/scroll-to-top-button";
 import { SiteFooter } from "./ui/site-footer";
 import { SiteHeader } from "./ui/site-header";
 import { VerificationBand } from "./ui/verification-band";
@@ -22,7 +23,7 @@ export default async function LandingPage() {
   if (userId) redirect("/discover");
   return (
     <div data-landing>
-      <SiteHeader showSections />
+      <SiteHeader showSections stickyOnMobile />
       <main id="content">
         <Hero />
         <Benefits />
@@ -34,6 +35,7 @@ export default async function LandingPage() {
       </main>
       <SiteFooter />
       <PhotoCredits />
+      <ScrollToTopButton />
     </div>
   );
 }

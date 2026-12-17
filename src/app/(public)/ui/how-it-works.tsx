@@ -3,7 +3,7 @@ import { IconBrandWhatsapp, IconCircleCheck } from "@tabler/icons-react";
 
 export function HowItWorks() {
   return (
-    <section id="como-funciona" className="bg-ivory">
+    <section id="como-funciona" className="scroll-mt-20 md:scroll-mt-0 bg-ivory">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 md:grid-cols-12 md:px-10 md:py-28">
         <div className="min-w-0 md:col-span-5 md:sticky md:top-10 md:self-start">
           <h2 className="text-3xl font-bold leading-tight tracking-[-0.03em] md:text-[2.75rem]">Primero se conocen en la app. El WhatsApp, después.</h2>

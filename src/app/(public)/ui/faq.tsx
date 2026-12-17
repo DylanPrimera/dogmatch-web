@@ -2,7 +2,7 @@ import { IconChevronDown } from "@tabler/icons-react";
 
 export function Faq() {
   return (
-    <section id="preguntas" className="mx-auto max-w-3xl px-5 py-20 md:px-10 md:py-28">
+    <section id="preguntas" className="scroll-mt-20 md:scroll-mt-0 mx-auto max-w-3xl px-5 py-20 md:px-10 md:py-28">
       <h2 className="text-3xl font-bold leading-tight tracking-[-0.03em] md:text-[2.75rem]">Preguntas frecuentes</h2>
       <div className="mt-10 divide-y divide-line border-y border-line">
         <details className="disclosure group py-5" open><summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold">¿Cuánto cuesta?<IconChevronDown className="size-5 text-ink-2 transition-transform group-open:rotate-180 shrink-0" aria-hidden="true" /></summary><p className="mt-3 max-w-[60ch] leading-relaxed text-ink-2">Nada. DogMatch es gratis.</p></details>
