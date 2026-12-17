@@ -35,7 +35,7 @@ export function ChatView({ match, matches: initialMatches, me, initialMessages, 
   }, [match.id, queryClient, router]);
 
   return (
-    <div className="flex h-dvh min-h-0 flex-col lg:grid lg:h-auto lg:min-h-0 lg:flex-1 lg:grid-cols-[23rem_minmax(0,1fr)] lg:gap-5">
+    <div className="flex h-full min-h-0 flex-col lg:grid lg:h-auto lg:min-h-0 lg:flex-1 lg:grid-cols-[23rem_minmax(0,1fr)] lg:gap-5">
       <MatchListPane matches={matches} currentId={match.id} />
       <div className="flex min-h-0 flex-1 flex-col">
         <ChatPane key={match.id} match={match} me={me} initialMessages={initialMessages} initialContact={initialContact} onClosed={onClosed} />

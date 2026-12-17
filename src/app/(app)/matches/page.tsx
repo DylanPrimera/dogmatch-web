@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Matches" };
 export default async function MatchesPage() {
   const matches = await getMatches();
   return (
-    <div className="mx-auto max-w-3xl px-5 pb-28 pt-5 lg:flex lg:h-dvh lg:max-w-none lg:flex-col lg:px-8 lg:pb-6 lg:pt-6">
+    <div className="mx-auto max-w-3xl px-5 pb-28 pt-5 lg:flex lg:h-full lg:max-w-none lg:flex-col lg:px-8 lg:pb-6 lg:pt-6">
       {matches.ok ? <MatchesView initialMatches={matches.data} /> : <ApiErrorPanel error={matches.error} />}
     </div>
   );

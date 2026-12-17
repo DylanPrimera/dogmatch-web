@@ -18,7 +18,7 @@ export default async function ChatPage({ params }: { params: Promise<{ id: strin
   const match = matches.ok ? matches.data.find((summary) => summary.id === id) : undefined;
   if (!error && !match) notFound();
   return (
-    <div className="flex h-dvh flex-col px-0 lg:px-8 lg:py-6">
+    <div className="flex h-full flex-col px-0 lg:px-8 lg:py-6">
       {error && !error.ok ? (
         <div className="px-5 pt-5">
           <ApiErrorPanel error={error.error} />
