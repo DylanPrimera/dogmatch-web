@@ -42,7 +42,7 @@ export function Stepper({ current }: { current: number }) {
               </span>
               {step < total ? (
                 <span className="stepper-connector mx-3 hidden h-px min-w-6 flex-1 bg-line lg:block" aria-hidden="true">
-                  <span className={`stepper-connector-fill block h-full bg-accent ${done ? "w-full" : "w-0"}`} />
+                  <span className={`stepper-connector-fill block h-full bg-accent ${done ? "" : "is-empty"}`} />
                 </span>
               ) : null}
             </li>

@@ -29,7 +29,7 @@ export function ConsentDemo({ children }: { children: ReactNode }) {
   }, []);
 
   return (
-    <div ref={ref} data-stage={stage} className="consent mt-5 rounded-2xl bg-paper p-4 shadow-[0_10px_30px_-18px_rgba(43,26,31,.35)]">
+    <div ref={ref} data-stage={stage} className="consent-demo mt-5 rounded-2xl bg-paper p-4 shadow-[0_10px_30px_-18px_rgba(43,26,31,.35)]">
       {children}
     </div>
   );

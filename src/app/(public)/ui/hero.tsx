@@ -19,7 +19,7 @@ export function Hero() {
       <figure className="hero-fig relative md:col-span-6 md:col-start-7">
         <div className="relative overflow-hidden rounded-2xl bg-line">
           <Image src="/images/golden-3.jpg" alt="Golden Retriever de pelo claro mirando hacia la derecha, foto de ejemplo" className="aspect-[4/5] w-full object-cover object-[88%_45%] md:aspect-[5/6]" width={1400} height={1050} sizes="(min-width: 1152px) 552px, (min-width: 768px) 50vw, 100vw" priority />
-          <span className="absolute left-4 top-4 rounded-full bg-ink/80 px-3 py-1 text-xs font-semibold tracking-wide text-paper backdrop-blur-sm">Ejemplo</span>
+          <span className="absolute left-4 top-4 rounded-full bg-ink/80 px-3 py-1 text-xs font-semibold tracking-wide text-paper">Ejemplo</span>
         </div>
         <figcaption className="relative -mt-24 mx-4 rounded-2xl bg-paper p-5 shadow-[0_18px_40px_-18px_rgba(43,26,31,.45)] md:absolute md:-left-10 md:bottom-10 md:mx-0 md:mt-0 md:w-80">
           <p className="text-lg font-bold tracking-[-0.02em] text-ink">Luna <span className="font-medium text-ink-2">· Golden Retriever</span></p>
